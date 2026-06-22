@@ -1,0 +1,6 @@
+{
+  "name": "Sales Prediction & Budget Optimization Dashboard",
+  "description": "An interactive full-stack machine learning simulator and sales forecasting dashboard with budget optimization algorithms and server-side Gemini data science insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
